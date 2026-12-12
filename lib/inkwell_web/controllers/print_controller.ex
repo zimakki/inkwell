@@ -31,9 +31,6 @@ defmodule InkwellWeb.PrintController do
       }
 
       {:ok, opts}
-    else
-      {:error, _} = err -> err
-      false -> {:error, :not_found}
     end
   end
 

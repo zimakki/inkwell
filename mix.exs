@@ -7,8 +7,9 @@ defmodule Inkwell.MixProject do
     [
       app: :inkwell,
       version: @version,
-      elixir: "~> 1.19",
+      elixir: "~> 1.20",
       elixirc_paths: elixirc_paths(Mix.env()),
+      elixirc_options: [warnings_as_errors: true],
       compilers: [:phoenix_live_view] ++ Mix.compilers(),
       listeners: [Phoenix.CodeReloader],
       start_permanent: Mix.env() == :prod,
@@ -102,7 +103,7 @@ defmodule Inkwell.MixProject do
         "deps.unlock --check-unused",
         "compile --warnings-as-errors",
         "credo --strict",
-        "test"
+        "test --warnings-as-errors"
       ],
       "assets.setup": ["esbuild.install --if-missing"],
       "assets.build": ["esbuild inkwell"],

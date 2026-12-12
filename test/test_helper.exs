@@ -10,6 +10,12 @@ Application.stop(:inkwell)
 
 for file <- [db_path, db_path <> "-wal", db_path <> "-shm"], do: File.rm(file)
 
+for {mod, _} <- :code.all_loaded(),
+    String.starts_with?(Atom.to_string(mod), "Elixir.Inkwell.Repo.Migrations.") do
+  :code.purge(mod)
+  :code.delete(mod)
+end
+
 {:ok, _} = Application.ensure_all_started(:inkwell)
 
 ExUnit.start()

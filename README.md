@@ -103,7 +103,7 @@ brew install inkwell
 
 ### From Source
 
-Requires Elixir ~> 1.19.
+Requires Elixir ~> 1.20.
 
 ```bash
 git clone https://github.com/zimakki/inkwell.git
