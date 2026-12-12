@@ -2,7 +2,6 @@ defmodule InkwellWeb.FileLive do
   @moduledoc "Renders a single markdown file and subscribes to PubSub for live reloads."
 
   use InkwellWeb, :live_view
-  require Logger
 
   @impl true
   def mount(%{"path" => path}, _session, socket) do

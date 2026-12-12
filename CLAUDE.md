@@ -49,7 +49,7 @@ Key patterns:
 
 ## Conventions
 
-- Elixir ~> 1.19, standard `mix format` style
+- Elixir ~> 1.20, standard `mix format` style
 - Burrito distribution (`mix release`, self-extracting binaries with bundled ERTS)
 - Static assets in `priv/static/`
 - Version lives in the `VERSION` file at the project root. To bump:
